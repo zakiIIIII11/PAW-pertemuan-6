@@ -1,1 +1,1 @@
-# Aplikasi Daftar Tugas Kuliah (TypeScript + Vite)
+# Aplikasi Daftar Tugas Kuliah - Versi Branch A
